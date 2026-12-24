@@ -1,0 +1,16 @@
+choice = input("Enter Odd or Even: ")
+
+if choice == "Odd" or choice == "odd":
+    print("Odd Numbers from 1 to 50:")
+    for i in range(1, 51):
+        if i % 2 != 0:
+            print(i)
+
+elif choice == "Even" or choice == "even":
+    print("Even Numbers from 1 to 50:")
+    for i in range(1, 51):
+        if i % 2 == 0:
+            print(i)
+
+else:
+    print("Invalid Input")
